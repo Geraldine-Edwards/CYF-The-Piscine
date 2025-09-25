@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="styles.css" />
+    <title>Calendly Demo</title>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <img
+          src="assets/images/profile.png"
+          alt="Profile Photo"
+          class="profile-pic"
+        />
+        <h1>Geraldine Edwards</h1>
+        <p class="bio">
+          Web enthusiast | Lifelong learner | Helping you book time with ease
+        </p>
+      </header>
+      <main>
+        <section class="booking-section">
+          <h2>Book an Appointment</h2>
+          <button class="booking-button" id="bookBtn">Book Now</button>
+          <button class="close-button" id="closeBtn">Close</button>
+          <div id="calendly"></div>
+        </section>
+      </main>
+    </div>
+  </body>
+  <script
+    src="https://assets.calendly.com/assets/external/widget.js"
+    async
+    type="text/javascript"
+  ></script>
+  <script src="script.js"></script>
+</html>
